@@ -18,7 +18,7 @@ MODEL = "openrouter/auto"
 # ----------------------------
 with open("IntelliPrep AI.json", "r", encoding="utf-8") as f:
     data = json.load(f)
-    st.write(data[22])
+    
 
 # ----------------------------
 # Search Knowledge Base
